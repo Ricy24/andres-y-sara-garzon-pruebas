@@ -41,4 +41,4 @@ pip install -r requirements.txt
 python -m pytest -v
 ```
 
-Resultado esperado: **61 pruebas aprobadas**.
+Resultado esperado: **67 pruebas aprobadas**.
